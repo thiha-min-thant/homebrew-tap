@@ -6,25 +6,25 @@ class Sev < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/thiha-min-thant/sevzero/releases/download/v0.3.0/sev_v0.3.0_darwin_arm64.tar.gz"
-      sha256 "4f2a23fcb550d85917ba6cc6a75f1144ac200ddabc37aad124885b0a04d5b194"
+      url "https://github.com/thiha-min-thant/sevzero/releases/download/v0.4.0/sev_v0.4.0_darwin_arm64.tar.gz"
+      sha256 "c7ab38fd0222a6ef95cd63ccd6662228e155426ffddfb78a922a395046df93ac"
     end
 
     on_intel do
-      url "https://github.com/thiha-min-thant/sevzero/releases/download/v0.3.0/sev_v0.3.0_darwin_amd64.tar.gz"
-      sha256 "daac66ac349b31fdd9f8791bb41b43b33f2123324c92f95775fae4c1dcc95d82"
+      url "https://github.com/thiha-min-thant/sevzero/releases/download/v0.4.0/sev_v0.4.0_darwin_amd64.tar.gz"
+      sha256 "4de9ba467247a40cc3b306579eec6bbb8584ad677f97e3972120b13dd4571fb4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thiha-min-thant/sevzero/releases/download/v0.3.0/sev_v0.3.0_linux_arm64.tar.gz"
-      sha256 "e9b802af1cc2594dad562e0b2bf00b7844becd46b640fc1a48deac4229435ed2"
+      url "https://github.com/thiha-min-thant/sevzero/releases/download/v0.4.0/sev_v0.4.0_linux_arm64.tar.gz"
+      sha256 "734156f7525c2947b92f8f9fb606606bb8d24369c6b4089aef5a8488c22e84fe"
     end
 
     on_intel do
-      url "https://github.com/thiha-min-thant/sevzero/releases/download/v0.3.0/sev_v0.3.0_linux_amd64.tar.gz"
-      sha256 "c5c1a775399443a1ef78e35b78b1641c7150c2a0acb92afb5ade79d70d8f71f6"
+      url "https://github.com/thiha-min-thant/sevzero/releases/download/v0.4.0/sev_v0.4.0_linux_amd64.tar.gz"
+      sha256 "82dc3a08aba6b8aaa67d2f23a49a64165e1cd832b0a6587c49e3a5ad4714b6e1"
     end
   end
 
